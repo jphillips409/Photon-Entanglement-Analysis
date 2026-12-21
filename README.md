@@ -46,4 +46,6 @@ The data is read out into a csv file. Each "event" is a single hit on a channel.
  - With wave forms:
    - Same format but with 2 additions immediately following Flags:
      - Probe_code (idk what this does).
-     - Wave form samples starting from time zero. Number of samples for this digitizer is (digitization length / 2) as it is a 2 ns digitizer. So, to convert from samples to time, multiply the sample indices by 2. 
+     - Wave form samples starting from time zero. Number of samples for this digitizer is (digitization length / 2) as it is a 2 ns digitizer. So, to convert from samples to time, multiply the sample indices by 2.
+
+You should be looking at East-West coincidences unless running is Singles All mode (see Box folder README), and both codes perform East-West matching for the plastic scatterers. 
