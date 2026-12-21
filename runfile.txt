@@ -1,0 +1,21 @@
+# Modify to run unpacker
+# Path
+PATH = "Data/"
+
+# Runnum
+RUNNUM = 35
+
+# Figure Path
+FPath = "/Figures/"
+
+# Unpack Waves?
+WAVES = True
+
+# Unpack all data? If not 0 (all) then set int
+ALLDAT = 20000
+
+# Correct CFD time stamp from simulation?
+CFDCORR = False
+
+# CFD correction spline file
+CFDCORR_SPL = "cfd_spline_knots_Delay2ns_Frac0.75.txt"
